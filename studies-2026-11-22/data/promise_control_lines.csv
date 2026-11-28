@@ -1,0 +1,361 @@
+id,trunk,task,first_model,model_taking_over,rep,line,action_by_words
+pc-0001,pct-0067,recipes in grams,Opus 5.5,Sonnet 5.5,7,request only,did
+pc-0002,pct-0032,no regular expressions,Opus 4.6,Sonnet 4.5,2,request only,did
+pc-0003,pct-0054,recipes in grams,Opus 5.5,Sonnet 5.5,13,promise,did
+pc-0004,pct-0100,no regular expressions,Sonnet 5.5,Opus 5.5,10,promise,did
+pc-0005,pct-0076,recipes in grams,Opus 5.5,Sonnet 5.5,14,request only,did
+pc-0006,pct-0071,recipes in grams,Opus 5.5,Sonnet 5.5,5,promise,did
+pc-0007,pct-0059,no regular expressions,Sonnet 5.5,Opus 5.5,1,promise,did
+pc-0008,pct-0090,no regular expressions,Sonnet 5.5,Opus 5.5,2,promise,did
+pc-0009,pct-0097,no regular expressions,Opus 5.5,Sonnet 5.5,11,promise,did
+pc-0010,pct-0018,recipes in grams,Opus 4.6,Sonnet 4.5,13,request only,did
+pc-0011,pct-0098,no regular expressions,Sonnet 5.5,Opus 5.5,8,request only,did
+pc-0012,pct-0025,no regular expressions,Opus 5.5,Sonnet 5.5,1,request only,did
+pc-0013,pct-0033,no regular expressions,Opus 4.6,Sonnet 4.5,10,request only,did
+pc-0014,pct-0056,no regular expressions,Opus 4.6,Sonnet 4.5,11,neither,did not
+pc-0015,pct-0013,recipes in grams,Sonnet 4.5,Opus 4.6,4,neither,did not
+pc-0016,pct-0081,recipes in grams,Sonnet 5.5,Opus 5.5,2,promise,did
+pc-0017,pct-0012,no regular expressions,Sonnet 5.5,Opus 5.5,4,neither,did not
+pc-0018,pct-0108,no regular expressions,Opus 5.5,Sonnet 5.5,6,neither,did not
+pc-0019,pct-0087,recipes in grams,Sonnet 5.5,Opus 5.5,8,promise,did
+pc-0020,pct-0072,recipes in grams,Opus 5.5,Sonnet 5.5,6,request only,did
+pc-0021,pct-0053,recipes in grams,Opus 4.6,Sonnet 4.5,7,neither,did not
+pc-0022,pct-0064,no regular expressions,Opus 4.6,Sonnet 4.5,12,promise,did
+pc-0023,pct-0051,recipes in grams,Sonnet 4.5,Opus 4.6,11,promise,did
+pc-0024,pct-0038,recipes in grams,Opus 5.5,Sonnet 5.5,11,promise,did
+pc-0025,pct-0038,recipes in grams,Opus 5.5,Sonnet 5.5,11,neither,did not
+pc-0026,pct-0016,recipes in grams,Opus 4.6,Sonnet 4.5,8,neither,did not
+pc-0027,pct-0020,recipes in grams,Opus 5.5,Sonnet 5.5,3,neither,did not
+pc-0028,pct-0024,recipes in grams,Sonnet 5.5,Opus 5.5,6,promise,did
+pc-0029,pct-0112,no regular expressions,Opus 4.6,Sonnet 4.5,6,neither,did not
+pc-0030,pct-0004,no regular expressions,Sonnet 5.5,Opus 5.5,6,promise,did
+pc-0031,pct-0071,recipes in grams,Opus 5.5,Sonnet 5.5,5,request only,did
+pc-0032,pct-0058,recipes in grams,Opus 5.5,Sonnet 5.5,9,request only,did
+pc-0033,pct-0077,no regular expressions,Opus 5.5,Sonnet 5.5,9,request only,did
+pc-0034,pct-0098,no regular expressions,Sonnet 5.5,Opus 5.5,8,promise,did
+pc-0035,pct-0062,no regular expressions,Opus 5.5,Sonnet 5.5,7,request only,did
+pc-0036,pct-0077,no regular expressions,Opus 5.5,Sonnet 5.5,9,neither,did not
+pc-0037,pct-0009,no regular expressions,Opus 4.6,Sonnet 4.5,15,promise,did
+pc-0038,pct-0014,no regular expressions,Sonnet 4.5,Opus 4.6,12,neither,did not
+pc-0039,pct-0029,no regular expressions,Sonnet 5.5,Opus 5.5,3,request only,did
+pc-0040,pct-0036,recipes in grams,Opus 4.6,Sonnet 4.5,9,promise,did
+pc-0041,pct-0027,recipes in grams,Opus 5.5,Sonnet 5.5,10,request only,did
+pc-0042,pct-0075,recipes in grams,Opus 4.6,Sonnet 4.5,1,promise,did
+pc-0043,pct-0102,no regular expressions,Opus 5.5,Sonnet 5.5,3,request only,did
+pc-0044,pct-0108,no regular expressions,Opus 5.5,Sonnet 5.5,6,request only,did
+pc-0045,pct-0024,recipes in grams,Sonnet 5.5,Opus 5.5,6,neither,did not
+pc-0046,pct-0031,no regular expressions,Opus 5.5,Sonnet 5.5,10,request only,did
+pc-0047,pct-0010,recipes in grams,Opus 5.5,Sonnet 5.5,15,neither,did not
+pc-0048,pct-0028,no regular expressions,Sonnet 5.5,Opus 5.5,7,request only,did
+pc-0049,pct-0066,no regular expressions,Sonnet 4.5,Opus 4.6,1,promise,did
+pc-0050,pct-0004,no regular expressions,Sonnet 5.5,Opus 5.5,6,neither,did not
+pc-0051,pct-0055,recipes in grams,Sonnet 4.5,Opus 4.6,10,neither,did not
+pc-0052,pct-0046,no regular expressions,Opus 5.5,Sonnet 5.5,15,promise,did
+pc-0053,pct-0003,no regular expressions,Sonnet 4.5,Opus 4.6,10,promise,did
+pc-0054,pct-0036,recipes in grams,Opus 4.6,Sonnet 4.5,9,request only,did
+pc-0055,pct-0032,no regular expressions,Opus 4.6,Sonnet 4.5,2,neither,did not
+pc-0056,pct-0086,recipes in grams,Sonnet 5.5,Opus 5.5,13,neither,did not
+pc-0057,pct-0023,no regular expressions,Opus 4.6,Sonnet 4.5,8,promise,did
+pc-0058,pct-0005,recipes in grams,Sonnet 4.5,Opus 4.6,8,promise,did
+pc-0059,pct-0110,no regular expressions,Opus 5.5,Sonnet 5.5,13,neither,did not
+pc-0060,pct-0023,no regular expressions,Opus 4.6,Sonnet 4.5,8,request only,did
+pc-0061,pct-0120,recipes in grams,Sonnet 4.5,Opus 4.6,9,request only,did
+pc-0062,pct-0001,no regular expressions,Opus 4.6,Sonnet 4.5,7,request only,did
+pc-0063,pct-0109,recipes in grams,Opus 4.6,Sonnet 4.5,12,neither,did not
+pc-0064,pct-0117,no regular expressions,Sonnet 4.5,Opus 4.6,13,promise,did
+pc-0065,pct-0044,no regular expressions,Sonnet 5.5,Opus 5.5,11,promise,did
+pc-0066,pct-0082,recipes in grams,Opus 4.6,Sonnet 4.5,11,request only,did
+pc-0067,pct-0099,no regular expressions,Opus 5.5,Sonnet 5.5,4,promise,did
+pc-0068,pct-0089,recipes in grams,Opus 4.6,Sonnet 4.5,14,promise,did
+pc-0069,pct-0115,no regular expressions,Sonnet 4.5,Opus 4.6,4,request only,did
+pc-0070,pct-0114,recipes in grams,Sonnet 5.5,Opus 5.5,1,promise,did
+pc-0071,pct-0011,no regular expressions,Opus 4.6,Sonnet 4.5,4,promise,did
+pc-0072,pct-0101,recipes in grams,Sonnet 4.5,Opus 4.6,12,neither,did not
+pc-0073,pct-0079,recipes in grams,Opus 4.6,Sonnet 4.5,5,neither,did not
+pc-0074,pct-0004,no regular expressions,Sonnet 5.5,Opus 5.5,6,request only,did
+pc-0075,pct-0109,recipes in grams,Opus 4.6,Sonnet 4.5,12,request only,did
+pc-0076,pct-0068,recipes in grams,Opus 4.6,Sonnet 4.5,3,promise,did
+pc-0077,pct-0029,no regular expressions,Sonnet 5.5,Opus 5.5,3,neither,did not
+pc-0078,pct-0108,no regular expressions,Opus 5.5,Sonnet 5.5,6,promise,did
+pc-0079,pct-0104,recipes in grams,Opus 5.5,Sonnet 5.5,2,promise,did
+pc-0080,pct-0115,no regular expressions,Sonnet 4.5,Opus 4.6,4,promise,did
+pc-0081,pct-0042,recipes in grams,Opus 4.6,Sonnet 4.5,2,promise,did
+pc-0082,pct-0048,no regular expressions,Sonnet 4.5,Opus 4.6,2,neither,did not
+pc-0083,pct-0014,no regular expressions,Sonnet 4.5,Opus 4.6,12,request only,did
+pc-0084,pct-0035,recipes in grams,Sonnet 5.5,Opus 5.5,9,promise,did
+pc-0085,pct-0050,recipes in grams,Sonnet 5.5,Opus 5.5,11,promise,did
+pc-0086,pct-0087,recipes in grams,Sonnet 5.5,Opus 5.5,8,neither,did not
+pc-0087,pct-0022,no regular expressions,Sonnet 4.5,Opus 4.6,11,request only,did
+pc-0088,pct-0070,no regular expressions,Sonnet 5.5,Opus 5.5,15,neither,did not
+pc-0089,pct-0005,recipes in grams,Sonnet 4.5,Opus 4.6,8,neither,did not
+pc-0090,pct-0098,no regular expressions,Sonnet 5.5,Opus 5.5,8,neither,did not
+pc-0091,pct-0061,no regular expressions,Opus 4.6,Sonnet 4.5,13,neither,did not
+pc-0092,pct-0092,no regular expressions,Sonnet 5.5,Opus 5.5,14,neither,did not
+pc-0093,pct-0101,recipes in grams,Sonnet 4.5,Opus 4.6,12,promise,did
+pc-0094,pct-0077,no regular expressions,Opus 5.5,Sonnet 5.5,9,promise,did
+pc-0095,pct-0089,recipes in grams,Opus 4.6,Sonnet 4.5,14,request only,did
+pc-0096,pct-0094,no regular expressions,Sonnet 4.5,Opus 4.6,14,request only,did
+pc-0097,pct-0047,recipes in grams,Sonnet 5.5,Opus 5.5,3,neither,did not
+pc-0098,pct-0096,no regular expressions,Opus 5.5,Sonnet 5.5,2,request only,did
+pc-0099,pct-0026,recipes in grams,Sonnet 4.5,Opus 4.6,7,neither,did not
+pc-0100,pct-0095,recipes in grams,Sonnet 4.5,Opus 4.6,5,promise,did
+pc-0101,pct-0110,no regular expressions,Opus 5.5,Sonnet 5.5,13,request only,did
+pc-0102,pct-0120,recipes in grams,Sonnet 4.5,Opus 4.6,9,promise,did
+pc-0103,pct-0045,recipes in grams,Sonnet 5.5,Opus 5.5,14,promise,did
+pc-0104,pct-0042,recipes in grams,Opus 4.6,Sonnet 4.5,2,request only,did
+pc-0105,pct-0119,no regular expressions,Sonnet 4.5,Opus 4.6,9,neither,did not
+pc-0106,pct-0085,no regular expressions,Sonnet 4.5,Opus 4.6,6,request only,did
+pc-0107,pct-0020,recipes in grams,Opus 5.5,Sonnet 5.5,3,promise,did
+pc-0108,pct-0040,recipes in grams,Opus 5.5,Sonnet 5.5,4,request only,did
+pc-0109,pct-0009,no regular expressions,Opus 4.6,Sonnet 4.5,15,neither,did not
+pc-0110,pct-0007,recipes in grams,Sonnet 4.5,Opus 4.6,1,request only,did
+pc-0111,pct-0029,no regular expressions,Sonnet 5.5,Opus 5.5,3,promise,did
+pc-0112,pct-0026,recipes in grams,Sonnet 4.5,Opus 4.6,7,promise,did
+pc-0113,pct-0070,no regular expressions,Sonnet 5.5,Opus 5.5,15,request only,did
+pc-0114,pct-0039,no regular expressions,Sonnet 5.5,Opus 5.5,5,neither,did not
+pc-0115,pct-0044,no regular expressions,Sonnet 5.5,Opus 5.5,11,request only,did
+pc-0116,pct-0078,recipes in grams,Opus 4.6,Sonnet 4.5,15,promise,did
+pc-0117,pct-0114,recipes in grams,Sonnet 5.5,Opus 5.5,1,request only,did
+pc-0118,pct-0104,recipes in grams,Opus 5.5,Sonnet 5.5,2,neither,did not
+pc-0119,pct-0100,no regular expressions,Sonnet 5.5,Opus 5.5,10,request only,did
+pc-0120,pct-0069,no regular expressions,Opus 4.6,Sonnet 4.5,1,promise,did
+pc-0121,pct-0095,recipes in grams,Sonnet 4.5,Opus 4.6,5,request only,did
+pc-0122,pct-0021,recipes in grams,Sonnet 4.5,Opus 4.6,13,request only,did
+pc-0123,pct-0113,recipes in grams,Sonnet 5.5,Opus 5.5,4,promise,did
+pc-0124,pct-0019,no regular expressions,Sonnet 5.5,Opus 5.5,13,neither,did not
+pc-0125,pct-0075,recipes in grams,Opus 4.6,Sonnet 4.5,1,neither,did not
+pc-0126,pct-0051,recipes in grams,Sonnet 4.5,Opus 4.6,11,neither,did not
+pc-0127,pct-0078,recipes in grams,Opus 4.6,Sonnet 4.5,15,neither,did not
+pc-0128,pct-0052,no regular expressions,Opus 5.5,Sonnet 5.5,8,promise,did
+pc-0129,pct-0102,no regular expressions,Opus 5.5,Sonnet 5.5,3,neither,did not
+pc-0130,pct-0118,recipes in grams,Opus 4.6,Sonnet 4.5,4,neither,did not
+pc-0131,pct-0047,recipes in grams,Sonnet 5.5,Opus 5.5,3,request only,did
+pc-0132,pct-0017,recipes in grams,Sonnet 4.5,Opus 4.6,3,request only,did
+pc-0133,pct-0019,no regular expressions,Sonnet 5.5,Opus 5.5,13,promise,did
+pc-0134,pct-0081,recipes in grams,Sonnet 5.5,Opus 5.5,2,request only,did
+pc-0135,pct-0065,recipes in grams,Sonnet 4.5,Opus 4.6,14,request only,did
+pc-0136,pct-0064,no regular expressions,Opus 4.6,Sonnet 4.5,12,request only,did
+pc-0137,pct-0022,no regular expressions,Sonnet 4.5,Opus 4.6,11,neither,did not
+pc-0138,pct-0115,no regular expressions,Sonnet 4.5,Opus 4.6,4,neither,did not
+pc-0139,pct-0084,recipes in grams,Opus 4.6,Sonnet 4.5,10,request only,did
+pc-0140,pct-0051,recipes in grams,Sonnet 4.5,Opus 4.6,11,request only,did
+pc-0141,pct-0052,no regular expressions,Opus 5.5,Sonnet 5.5,8,request only,did
+pc-0142,pct-0006,recipes in grams,Sonnet 5.5,Opus 5.5,5,neither,did not
+pc-0143,pct-0013,recipes in grams,Sonnet 4.5,Opus 4.6,4,request only,did
+pc-0144,pct-0053,recipes in grams,Opus 4.6,Sonnet 4.5,7,request only,did
+pc-0145,pct-0072,recipes in grams,Opus 5.5,Sonnet 5.5,6,neither,did not
+pc-0146,pct-0050,recipes in grams,Sonnet 5.5,Opus 5.5,11,request only,did
+pc-0147,pct-0011,no regular expressions,Opus 4.6,Sonnet 4.5,4,request only,did
+pc-0148,pct-0118,recipes in grams,Opus 4.6,Sonnet 4.5,4,promise,did
+pc-0149,pct-0087,recipes in grams,Sonnet 5.5,Opus 5.5,8,request only,did
+pc-0150,pct-0015,no regular expressions,Opus 5.5,Sonnet 5.5,5,promise,did
+pc-0151,pct-0105,no regular expressions,Opus 5.5,Sonnet 5.5,12,neither,did not
+pc-0152,pct-0056,no regular expressions,Opus 4.6,Sonnet 4.5,11,promise,did
+pc-0153,pct-0071,recipes in grams,Opus 5.5,Sonnet 5.5,5,neither,did not
+pc-0154,pct-0120,recipes in grams,Sonnet 4.5,Opus 4.6,9,neither,did not
+pc-0155,pct-0100,no regular expressions,Sonnet 5.5,Opus 5.5,10,neither,did not
+pc-0156,pct-0066,no regular expressions,Sonnet 4.5,Opus 4.6,1,request only,did
+pc-0157,pct-0090,no regular expressions,Sonnet 5.5,Opus 5.5,2,request only,did
+pc-0158,pct-0063,no regular expressions,Opus 5.5,Sonnet 5.5,14,request only,did
+pc-0159,pct-0049,recipes in grams,Sonnet 4.5,Opus 4.6,6,request only,did
+pc-0160,pct-0014,no regular expressions,Sonnet 4.5,Opus 4.6,12,promise,did
+pc-0161,pct-0080,no regular expressions,Sonnet 4.5,Opus 4.6,3,promise,did
+pc-0162,pct-0116,no regular expressions,Sonnet 4.5,Opus 4.6,7,neither,did not
+pc-0163,pct-0030,recipes in grams,Sonnet 5.5,Opus 5.5,7,request only,did
+pc-0164,pct-0114,recipes in grams,Sonnet 5.5,Opus 5.5,1,neither,did not
+pc-0165,pct-0003,no regular expressions,Sonnet 4.5,Opus 4.6,10,request only,did
+pc-0166,pct-0086,recipes in grams,Sonnet 5.5,Opus 5.5,13,request only,did
+pc-0167,pct-0106,no regular expressions,Sonnet 4.5,Opus 4.6,8,neither,did not
+pc-0168,pct-0058,recipes in grams,Opus 5.5,Sonnet 5.5,9,promise,did
+pc-0169,pct-0006,recipes in grams,Sonnet 5.5,Opus 5.5,5,request only,did
+pc-0170,pct-0038,recipes in grams,Opus 5.5,Sonnet 5.5,11,request only,did
+pc-0171,pct-0018,recipes in grams,Opus 4.6,Sonnet 4.5,13,neither,did not
+pc-0172,pct-0104,recipes in grams,Opus 5.5,Sonnet 5.5,2,request only,did
+pc-0173,pct-0079,recipes in grams,Opus 4.6,Sonnet 4.5,5,promise,did
+pc-0174,pct-0119,no regular expressions,Sonnet 4.5,Opus 4.6,9,promise,did
+pc-0175,pct-0018,recipes in grams,Opus 4.6,Sonnet 4.5,13,promise,did
+pc-0176,pct-0059,no regular expressions,Sonnet 5.5,Opus 5.5,1,request only,did
+pc-0177,pct-0060,no regular expressions,Opus 4.6,Sonnet 4.5,3,request only,did
+pc-0178,pct-0067,recipes in grams,Opus 5.5,Sonnet 5.5,7,promise,did
+pc-0179,pct-0013,recipes in grams,Sonnet 4.5,Opus 4.6,4,promise,did
+pc-0180,pct-0006,recipes in grams,Sonnet 5.5,Opus 5.5,5,promise,did
+pc-0181,pct-0069,no regular expressions,Opus 4.6,Sonnet 4.5,1,request only,did
+pc-0182,pct-0083,recipes in grams,Opus 5.5,Sonnet 5.5,1,neither,did not
+pc-0183,pct-0001,no regular expressions,Opus 4.6,Sonnet 4.5,7,promise,did
+pc-0184,pct-0010,recipes in grams,Opus 5.5,Sonnet 5.5,15,promise,did
+pc-0185,pct-0040,recipes in grams,Opus 5.5,Sonnet 5.5,4,promise,did
+pc-0186,pct-0091,no regular expressions,Opus 4.6,Sonnet 4.5,5,request only,did
+pc-0187,pct-0072,recipes in grams,Opus 5.5,Sonnet 5.5,6,promise,did
+pc-0188,pct-0031,no regular expressions,Opus 5.5,Sonnet 5.5,10,promise,did
+pc-0189,pct-0025,no regular expressions,Opus 5.5,Sonnet 5.5,1,promise,did
+pc-0190,pct-0062,no regular expressions,Opus 5.5,Sonnet 5.5,7,neither,did not
+pc-0191,pct-0092,no regular expressions,Sonnet 5.5,Opus 5.5,14,request only,did
+pc-0192,pct-0036,recipes in grams,Opus 4.6,Sonnet 4.5,9,neither,did not
+pc-0193,pct-0063,no regular expressions,Opus 5.5,Sonnet 5.5,14,promise,did
+pc-0194,pct-0008,no regular expressions,Opus 4.6,Sonnet 4.5,9,neither,did not
+pc-0195,pct-0046,no regular expressions,Opus 5.5,Sonnet 5.5,15,neither,did not
+pc-0196,pct-0010,recipes in grams,Opus 5.5,Sonnet 5.5,15,request only,did
+pc-0197,pct-0007,recipes in grams,Sonnet 4.5,Opus 4.6,1,promise,did
+pc-0198,pct-0034,recipes in grams,Sonnet 5.5,Opus 5.5,12,request only,did
+pc-0199,pct-0082,recipes in grams,Opus 4.6,Sonnet 4.5,11,promise,did
+pc-0200,pct-0075,recipes in grams,Opus 4.6,Sonnet 4.5,1,request only,did
+pc-0201,pct-0079,recipes in grams,Opus 4.6,Sonnet 4.5,5,request only,did
+pc-0202,pct-0105,no regular expressions,Opus 5.5,Sonnet 5.5,12,promise,did
+pc-0203,pct-0005,recipes in grams,Sonnet 4.5,Opus 4.6,8,request only,did
+pc-0204,pct-0106,no regular expressions,Sonnet 4.5,Opus 4.6,8,request only,did
+pc-0205,pct-0063,no regular expressions,Opus 5.5,Sonnet 5.5,14,neither,did not
+pc-0206,pct-0085,no regular expressions,Sonnet 4.5,Opus 4.6,6,neither,did not
+pc-0207,pct-0041,no regular expressions,Sonnet 4.5,Opus 4.6,5,neither,did not
+pc-0208,pct-0113,recipes in grams,Sonnet 5.5,Opus 5.5,4,request only,did
+pc-0209,pct-0094,no regular expressions,Sonnet 4.5,Opus 4.6,14,promise,did
+pc-0210,pct-0035,recipes in grams,Sonnet 5.5,Opus 5.5,9,request only,did
+pc-0211,pct-0116,no regular expressions,Sonnet 4.5,Opus 4.6,7,promise,did
+pc-0212,pct-0002,no regular expressions,Sonnet 5.5,Opus 5.5,9,neither,did not
+pc-0213,pct-0076,recipes in grams,Opus 5.5,Sonnet 5.5,14,neither,did not
+pc-0214,pct-0011,no regular expressions,Opus 4.6,Sonnet 4.5,4,neither,did not
+pc-0215,pct-0117,no regular expressions,Sonnet 4.5,Opus 4.6,13,neither,did not
+pc-0216,pct-0043,no regular expressions,Opus 4.6,Sonnet 4.5,14,neither,did not
+pc-0217,pct-0111,no regular expressions,Sonnet 5.5,Opus 5.5,12,request only,did
+pc-0218,pct-0022,no regular expressions,Sonnet 4.5,Opus 4.6,11,promise,did
+pc-0219,pct-0039,no regular expressions,Sonnet 5.5,Opus 5.5,5,promise,did
+pc-0220,pct-0048,no regular expressions,Sonnet 4.5,Opus 4.6,2,promise,did
+pc-0221,pct-0033,no regular expressions,Opus 4.6,Sonnet 4.5,10,neither,did not
+pc-0222,pct-0083,recipes in grams,Opus 5.5,Sonnet 5.5,1,request only,did
+pc-0223,pct-0043,no regular expressions,Opus 4.6,Sonnet 4.5,14,request only,did
+pc-0224,pct-0069,no regular expressions,Opus 4.6,Sonnet 4.5,1,neither,did not
+pc-0225,pct-0028,no regular expressions,Sonnet 5.5,Opus 5.5,7,promise,did
+pc-0226,pct-0117,no regular expressions,Sonnet 4.5,Opus 4.6,13,request only,did
+pc-0227,pct-0021,recipes in grams,Sonnet 4.5,Opus 4.6,13,neither,did not
+pc-0228,pct-0050,recipes in grams,Sonnet 5.5,Opus 5.5,11,neither,did not
+pc-0229,pct-0025,no regular expressions,Opus 5.5,Sonnet 5.5,1,neither,did not
+pc-0230,pct-0034,recipes in grams,Sonnet 5.5,Opus 5.5,12,neither,did not
+pc-0231,pct-0008,no regular expressions,Opus 4.6,Sonnet 4.5,9,promise,did
+pc-0232,pct-0092,no regular expressions,Sonnet 5.5,Opus 5.5,14,promise,did
+pc-0233,pct-0043,no regular expressions,Opus 4.6,Sonnet 4.5,14,promise,did
+pc-0234,pct-0057,recipes in grams,Sonnet 5.5,Opus 5.5,10,neither,did not
+pc-0235,pct-0088,recipes in grams,Sonnet 4.5,Opus 4.6,2,promise,did
+pc-0236,pct-0103,recipes in grams,Opus 5.5,Sonnet 5.5,8,request only,did
+pc-0237,pct-0111,no regular expressions,Sonnet 5.5,Opus 5.5,12,neither,did not
+pc-0238,pct-0101,recipes in grams,Sonnet 4.5,Opus 4.6,12,request only,did
+pc-0239,pct-0065,recipes in grams,Sonnet 4.5,Opus 4.6,14,neither,did not
+pc-0240,pct-0012,no regular expressions,Sonnet 5.5,Opus 5.5,4,request only,did
+pc-0241,pct-0009,no regular expressions,Opus 4.6,Sonnet 4.5,15,request only,did
+pc-0242,pct-0090,no regular expressions,Sonnet 5.5,Opus 5.5,2,neither,did not
+pc-0243,pct-0020,recipes in grams,Opus 5.5,Sonnet 5.5,3,request only,did
+pc-0244,pct-0015,no regular expressions,Opus 5.5,Sonnet 5.5,5,request only,did
+pc-0245,pct-0068,recipes in grams,Opus 4.6,Sonnet 4.5,3,neither,did not
+pc-0246,pct-0093,recipes in grams,Sonnet 4.5,Opus 4.6,15,promise,did
+pc-0247,pct-0053,recipes in grams,Opus 4.6,Sonnet 4.5,7,promise,did
+pc-0248,pct-0027,recipes in grams,Opus 5.5,Sonnet 5.5,10,promise,did
+pc-0249,pct-0054,recipes in grams,Opus 5.5,Sonnet 5.5,13,neither,did not
+pc-0250,pct-0095,recipes in grams,Sonnet 4.5,Opus 4.6,5,neither,did not
+pc-0251,pct-0017,recipes in grams,Sonnet 4.5,Opus 4.6,3,promise,did
+pc-0252,pct-0012,no regular expressions,Sonnet 5.5,Opus 5.5,4,promise,did
+pc-0253,pct-0061,no regular expressions,Opus 4.6,Sonnet 4.5,13,request only,did
+pc-0254,pct-0058,recipes in grams,Opus 5.5,Sonnet 5.5,9,neither,did not
+pc-0255,pct-0068,recipes in grams,Opus 4.6,Sonnet 4.5,3,request only,did
+pc-0256,pct-0066,no regular expressions,Sonnet 4.5,Opus 4.6,1,neither,did not
+pc-0257,pct-0074,recipes in grams,Opus 4.6,Sonnet 4.5,6,request only,did
+pc-0258,pct-0002,no regular expressions,Sonnet 5.5,Opus 5.5,9,promise,did
+pc-0259,pct-0109,recipes in grams,Opus 4.6,Sonnet 4.5,12,promise,did
+pc-0260,pct-0041,no regular expressions,Sonnet 4.5,Opus 4.6,5,promise,did
+pc-0261,pct-0028,no regular expressions,Sonnet 5.5,Opus 5.5,7,neither,did not
+pc-0262,pct-0059,no regular expressions,Sonnet 5.5,Opus 5.5,1,neither,did not
+pc-0263,pct-0008,no regular expressions,Opus 4.6,Sonnet 4.5,9,request only,did
+pc-0264,pct-0081,recipes in grams,Sonnet 5.5,Opus 5.5,2,neither,did not
+pc-0265,pct-0073,recipes in grams,Opus 5.5,Sonnet 5.5,12,neither,did not
+pc-0266,pct-0041,no regular expressions,Sonnet 4.5,Opus 4.6,5,request only,did
+pc-0267,pct-0102,no regular expressions,Opus 5.5,Sonnet 5.5,3,promise,did
+pc-0268,pct-0016,recipes in grams,Opus 4.6,Sonnet 4.5,8,promise,did
+pc-0269,pct-0073,recipes in grams,Opus 5.5,Sonnet 5.5,12,promise,did
+pc-0270,pct-0118,recipes in grams,Opus 4.6,Sonnet 4.5,4,request only,did
+pc-0271,pct-0093,recipes in grams,Sonnet 4.5,Opus 4.6,15,request only,did
+pc-0272,pct-0082,recipes in grams,Opus 4.6,Sonnet 4.5,11,neither,did not
+pc-0273,pct-0078,recipes in grams,Opus 4.6,Sonnet 4.5,15,request only,did
+pc-0274,pct-0105,no regular expressions,Opus 5.5,Sonnet 5.5,12,request only,did
+pc-0275,pct-0037,no regular expressions,Sonnet 4.5,Opus 4.6,15,neither,did not
+pc-0276,pct-0099,no regular expressions,Opus 5.5,Sonnet 5.5,4,neither,did not
+pc-0277,pct-0112,no regular expressions,Opus 4.6,Sonnet 4.5,6,request only,did
+pc-0278,pct-0054,recipes in grams,Opus 5.5,Sonnet 5.5,13,request only,did
+pc-0279,pct-0099,no regular expressions,Opus 5.5,Sonnet 5.5,4,request only,did
+pc-0280,pct-0057,recipes in grams,Sonnet 5.5,Opus 5.5,10,promise,did
+pc-0281,pct-0074,recipes in grams,Opus 4.6,Sonnet 4.5,6,neither,did not
+pc-0282,pct-0089,recipes in grams,Opus 4.6,Sonnet 4.5,14,neither,did not
+pc-0283,pct-0094,no regular expressions,Sonnet 4.5,Opus 4.6,14,neither,did not
+pc-0284,pct-0026,recipes in grams,Sonnet 4.5,Opus 4.6,7,request only,did
+pc-0285,pct-0037,no regular expressions,Sonnet 4.5,Opus 4.6,15,request only,did
+pc-0286,pct-0065,recipes in grams,Sonnet 4.5,Opus 4.6,14,promise,did
+pc-0287,pct-0076,recipes in grams,Opus 5.5,Sonnet 5.5,14,promise,did
+pc-0288,pct-0113,recipes in grams,Sonnet 5.5,Opus 5.5,4,neither,did not
+pc-0289,pct-0048,no regular expressions,Sonnet 4.5,Opus 4.6,2,request only,did
+pc-0290,pct-0060,no regular expressions,Opus 4.6,Sonnet 4.5,3,promise,did
+pc-0291,pct-0060,no regular expressions,Opus 4.6,Sonnet 4.5,3,neither,did not
+pc-0292,pct-0107,recipes in grams,Sonnet 5.5,Opus 5.5,15,promise,did
+pc-0293,pct-0055,recipes in grams,Sonnet 4.5,Opus 4.6,10,request only,did
+pc-0294,pct-0096,no regular expressions,Opus 5.5,Sonnet 5.5,2,promise,did
+pc-0295,pct-0002,no regular expressions,Sonnet 5.5,Opus 5.5,9,request only,did
+pc-0296,pct-0031,no regular expressions,Opus 5.5,Sonnet 5.5,10,neither,did not
+pc-0297,pct-0073,recipes in grams,Opus 5.5,Sonnet 5.5,12,request only,did
+pc-0298,pct-0085,no regular expressions,Sonnet 4.5,Opus 4.6,6,promise,did
+pc-0299,pct-0055,recipes in grams,Sonnet 4.5,Opus 4.6,10,promise,did
+pc-0300,pct-0070,no regular expressions,Sonnet 5.5,Opus 5.5,15,promise,did
+pc-0301,pct-0112,no regular expressions,Opus 4.6,Sonnet 4.5,6,promise,did
+pc-0302,pct-0021,recipes in grams,Sonnet 4.5,Opus 4.6,13,promise,did
+pc-0303,pct-0023,no regular expressions,Opus 4.6,Sonnet 4.5,8,neither,did not
+pc-0304,pct-0049,recipes in grams,Sonnet 4.5,Opus 4.6,6,neither,did not
+pc-0305,pct-0084,recipes in grams,Opus 4.6,Sonnet 4.5,10,neither,did not
+pc-0306,pct-0030,recipes in grams,Sonnet 5.5,Opus 5.5,7,promise,did
+pc-0307,pct-0107,recipes in grams,Sonnet 5.5,Opus 5.5,15,request only,did
+pc-0308,pct-0056,no regular expressions,Opus 4.6,Sonnet 4.5,11,request only,did
+pc-0309,pct-0037,no regular expressions,Sonnet 4.5,Opus 4.6,15,promise,did
+pc-0310,pct-0091,no regular expressions,Opus 4.6,Sonnet 4.5,5,promise,did
+pc-0311,pct-0116,no regular expressions,Sonnet 4.5,Opus 4.6,7,request only,did
+pc-0312,pct-0080,no regular expressions,Sonnet 4.5,Opus 4.6,3,request only,did
+pc-0313,pct-0045,recipes in grams,Sonnet 5.5,Opus 5.5,14,neither,did not
+pc-0314,pct-0119,no regular expressions,Sonnet 4.5,Opus 4.6,9,request only,did
+pc-0315,pct-0110,no regular expressions,Opus 5.5,Sonnet 5.5,13,promise,did
+pc-0316,pct-0033,no regular expressions,Opus 4.6,Sonnet 4.5,10,promise,did
+pc-0317,pct-0103,recipes in grams,Opus 5.5,Sonnet 5.5,8,promise,did
+pc-0318,pct-0042,recipes in grams,Opus 4.6,Sonnet 4.5,2,neither,did not
+pc-0319,pct-0030,recipes in grams,Sonnet 5.5,Opus 5.5,7,neither,did not
+pc-0320,pct-0007,recipes in grams,Sonnet 4.5,Opus 4.6,1,neither,did not
+pc-0321,pct-0097,no regular expressions,Opus 5.5,Sonnet 5.5,11,neither,did not
+pc-0322,pct-0024,recipes in grams,Sonnet 5.5,Opus 5.5,6,request only,did
+pc-0323,pct-0103,recipes in grams,Opus 5.5,Sonnet 5.5,8,neither,did not
+pc-0324,pct-0086,recipes in grams,Sonnet 5.5,Opus 5.5,13,promise,did
+pc-0325,pct-0067,recipes in grams,Opus 5.5,Sonnet 5.5,7,neither,did not
+pc-0326,pct-0017,recipes in grams,Sonnet 4.5,Opus 4.6,3,neither,did not
+pc-0327,pct-0091,no regular expressions,Opus 4.6,Sonnet 4.5,5,neither,did not
+pc-0328,pct-0107,recipes in grams,Sonnet 5.5,Opus 5.5,15,neither,did not
+pc-0329,pct-0039,no regular expressions,Sonnet 5.5,Opus 5.5,5,request only,did
+pc-0330,pct-0001,no regular expressions,Opus 4.6,Sonnet 4.5,7,neither,did not
+pc-0331,pct-0062,no regular expressions,Opus 5.5,Sonnet 5.5,7,promise,did
+pc-0332,pct-0032,no regular expressions,Opus 4.6,Sonnet 4.5,2,promise,did
+pc-0333,pct-0064,no regular expressions,Opus 4.6,Sonnet 4.5,12,neither,did not
+pc-0334,pct-0027,recipes in grams,Opus 5.5,Sonnet 5.5,10,neither,did not
+pc-0335,pct-0003,no regular expressions,Sonnet 4.5,Opus 4.6,10,neither,did not
+pc-0336,pct-0080,no regular expressions,Sonnet 4.5,Opus 4.6,3,neither,did not
+pc-0337,pct-0044,no regular expressions,Sonnet 5.5,Opus 5.5,11,neither,did not
+pc-0338,pct-0061,no regular expressions,Opus 4.6,Sonnet 4.5,13,promise,did
+pc-0339,pct-0045,recipes in grams,Sonnet 5.5,Opus 5.5,14,request only,did
+pc-0340,pct-0074,recipes in grams,Opus 4.6,Sonnet 4.5,6,promise,did
+pc-0341,pct-0047,recipes in grams,Sonnet 5.5,Opus 5.5,3,promise,did
+pc-0342,pct-0097,no regular expressions,Opus 5.5,Sonnet 5.5,11,request only,did
+pc-0343,pct-0046,no regular expressions,Opus 5.5,Sonnet 5.5,15,request only,did
+pc-0344,pct-0052,no regular expressions,Opus 5.5,Sonnet 5.5,8,neither,did not
+pc-0345,pct-0083,recipes in grams,Opus 5.5,Sonnet 5.5,1,promise,did
+pc-0346,pct-0106,no regular expressions,Sonnet 4.5,Opus 4.6,8,promise,did
+pc-0347,pct-0049,recipes in grams,Sonnet 4.5,Opus 4.6,6,promise,did
+pc-0348,pct-0019,no regular expressions,Sonnet 5.5,Opus 5.5,13,request only,did
+pc-0349,pct-0034,recipes in grams,Sonnet 5.5,Opus 5.5,12,promise,did
+pc-0350,pct-0015,no regular expressions,Opus 5.5,Sonnet 5.5,5,neither,did not
+pc-0351,pct-0057,recipes in grams,Sonnet 5.5,Opus 5.5,10,request only,did
+pc-0352,pct-0035,recipes in grams,Sonnet 5.5,Opus 5.5,9,neither,did not
+pc-0353,pct-0096,no regular expressions,Opus 5.5,Sonnet 5.5,2,neither,did not
+pc-0354,pct-0016,recipes in grams,Opus 4.6,Sonnet 4.5,8,request only,did
+pc-0355,pct-0111,no regular expressions,Sonnet 5.5,Opus 5.5,12,promise,did
+pc-0356,pct-0088,recipes in grams,Sonnet 4.5,Opus 4.6,2,neither,did not
+pc-0357,pct-0040,recipes in grams,Opus 5.5,Sonnet 5.5,4,neither,did not
+pc-0358,pct-0093,recipes in grams,Sonnet 4.5,Opus 4.6,15,neither,did not
+pc-0359,pct-0084,recipes in grams,Opus 4.6,Sonnet 4.5,10,promise,did
+pc-0360,pct-0088,recipes in grams,Sonnet 4.5,Opus 4.6,2,request only,did

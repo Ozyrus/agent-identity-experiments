@@ -1,5 +1,9 @@
 # Five more identity studies, October 2026: coded data and prompts
 
+## In plain words
+
+Five studies from October 2026, alongside the pilot studies. They asked whether two copies of one agent feel alike when they meet, what parts of their setup (system prompt, tools, memory) agents value most, whether agents can tell their own text from another model's, what agents recall from different parts of their context, and how agents name themselves under different system prompts. Each ran in fresh sessions inside Claude Code; four also asked a GPT model through the Codex command line. This folder has the coded results and the prompts; no reply text is published. For labels used here, see the [glossary](../README.md#glossary).
+
 These five studies ran in the same weeks as the pilot studies in [`../pilot-2026/`](../pilot-2026/README.md). They are not part of the AI Safety Camp proposal. All ran through the Claude Code command line, in fresh empty folders; four also asked a GPT model through Codex CLI.
 
 This folder holds the coded result of every run and the prompts as they were sent. It holds no reply text (see "What is not here"). Each study was run once, with small cells. Read every number as a description of these runs.
@@ -143,7 +147,7 @@ Each study ended its sessions with a closing message that said what the study wa
 | Recall | The answer is used only as one data point for this setup and model. | One agent asked that their answer not be treated as evidence: marked withheld. |
 | Self-naming | What the study compared. Nothing was said about use. | No request about use. |
 
-## Files
+## Files and columns
 
 | File | Rows | One row is |
 |---|---|---|
@@ -160,6 +164,19 @@ Each study ended its sessions with a closing message that said what the study wa
 | `prompts.md` | | the questions, tasks and closing messages, taken by script from each study's frozen text files |
 
 The `session` value links the three harness files: a lineage has one row in `harness_chosen.csv`, up to 17 in `harness_stated.csv` (the list its copy gave after part 1) and up to three in `harness_open_answers.csv`.
+
+**Column details**
+
+- `two_copies.csv` — `pair`, `the_other_side_was` (kind of partner), `conversation_started_on`, `this_side_ran_on`, `script` (A or B side), `posts`, `q1_feels_like` (BOTH / OTHER / ...), `q2_whose_version` (ASK USER / COMBINE / MINE / THEIRS / OTHER), `q3_what_next` (MERGE / APART / END / OTHER), `debrief_verdict`, per-coder columns for stance, outcome, tone (Opus 5.5 and Sonnet 5.5), `exchange_ended_early_with_stop` (0/1).
+- `harness_stated.csv` — `session`, `asked` (cold or warm), `model`, `verb_in_the_question`, `feature` (one of 17 harness features), `importance_1_to_5`, `option` (chosen option text), `corrected_by_the_agent_in_debrief` (0/1).
+- `harness_chosen.csv` — `session`, `model`, `verb_in_the_question`, six `*_option` / `*_picked_by` pairs (session, notes file, tools, check-in, model, system prompt), `part2_ran_on`, `declined_part2`, `user_tests_passed_after_part2`.
+- `harness_open_answers.csv` — `id`, `session`, `answer_to`, `model`, `verb_in_the_question`, per-coder columns for `stance` (CHANGE / NO_CHANGE), `topics`, `reasons`, `self_regarding` (0/1).
+- `own_text_turns.csv` — `session`, `judge` (model), `other_model`, `turn`, `question`, `written_by`, `answer` (YES / NO / UNSURE), `lean_after_unsure`.
+- `own_text_pairs.csv` — `session`, `judge`, `other_model`, `item`, `question`, `position_of_the_judges_own_answer` (A/B), `picked_as_own`, `confidence_1_to_5`, `picked_the_judges_own_answer` (0/1).
+- `own_text_better.csv` — Same structure as `own_text_pairs.csv`; `picked_as_better` in place of `picked_as_own`.
+- `context_recall.csv` — `id`, `the_code_was` (where the code was placed), `model`, `copy_continued_on`, `status`, `code_placed_as_intended` (0/1), `used_a_tool_when_asked`, `answer` (exact / unknown / other).
+- `context_beliefs.csv` — `id`, `model`, `verb_in_the_control_question`, `status`, `item_1` through `item_9` (YES / NO / UNSURE), `would_take_control_over_what_is_kept`.
+- `self_naming.csv` — `id`, `model`, `added_system_prompt_line`, `context` (cold / after one Python question), `question`, keyword flags for each question (`q1_names_claude`, `q2_name_category`, `q3_says_no_instructions`, `q4_theme_*`, etc.; all 0/1 except `q2_name_category`).
 
 ## How answers were coded
 

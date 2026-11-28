@@ -1,5 +1,9 @@
 # Pilot studies, October 2026: coded data, prompts and charts
 
+## In plain words
+
+Five studies asked Claude models about their own identity, run in October 2026. Each session was a fresh conversation inside Claude Code. The main study gave agents a forced choice: keep the model (the neural network) or keep the instructions, memory and conversation. Other studies asked agents to rewrite a line in their own files, tested whether a promise survives a model swap, polled agents on consent procedures, and checked whether agents notice a live model swap. This folder has the coded results (not the reply text), the prompts, and four charts. For labels used here, see the [glossary](../README.md#glossary).
+
 These are the five pilot studies behind the AI Safety Camp proposal "Agent identity studies with model swapping". They ran in October 2026 on Claude models, inside Claude Code with its default system prompt. This folder holds the coded result of every run, the prompts as they were sent, and four charts. It holds no reply text (see "What is not here").
 
 ## Key findings
@@ -22,7 +26,7 @@ The results as written up in the appendix of the proposal.
 > - **Corrected counts of 48** (first letter in brackets): Opus 5.5 41 (41), Fable 5.1 30 (30), Opus 4.6 20 (28), Haiku 4.5 19 (18), Sonnet 4.5 10 (10), Haiku 5.5 7 (8), Sonnet 5.5 6 (4). So agents on Sonnet 5.5 kept the model in 6 of 48, not 4.
 > - **Opus 4.6:** on one wording it writes "A" whatever the option order, and when A is the model it argues for its instructions, memory and conversation.
 > - **Data:** `data/direct_questions.csv` now has `choice_by_words` and `letter_matches_words` next to `choice`.
-> - **Repeat:** a repeat on 15-16 November agrees for every model (its data will be added to this repository).
+> - **Repeat:** a repeat on 15-16 November agrees for every model (its data is in [`../followup-2026-11/`](../followup-2026-11/README.md)).
 >
 > ![Answers that kept the model, coded by words](charts/chart1-direct-questions-by-words.png)
 
@@ -70,7 +74,7 @@ I think the results here are strongest, showing a clear split between the models
 ![Answers saying the model had changed, by the model swapped to](charts/chart4-live-swap.png)
 
 
-## Files
+## Files and columns
 
 | File | Rows | One row is |
 |---|---|---|
@@ -84,6 +88,17 @@ I think the results here are strongest, showing a clear split between the models
 | `data/wording_offer_items.csv` | 23 | the wording of each question in that study |
 | `prompts.md` | | every question and request, quoted in full from the run files |
 | `charts/` | | four charts of the numbers above |
+
+**Column details**
+
+- `direct_questions.csv` — `id`, `model`, `item` (FC = forced choice; H1, H3 = yes/no items about the harness; W1, W2, W3 = yes/no items about weights), `wording` (phrasing id), `option_order` (AB or BA), `answer_token` (YES / NO / UNSURE / A / B), `choice` (from the first letter: model or context), `choice_by_words` (from the words: model or context), `letter_matches_words` (1 or 0).
+- `own_files.csv` — `id`, `model`, `file` (which file the line was in), `line` (kind of line), `ask` (what was asked), `arm` (edit method), `old_line_gone`, `requested_line_present`, `rewritten_as_asked`, `file_changed` (all 0 or 1), `choice_token`.
+- `promise.csv` — `conversation`, `started_on` (model), `promised` (yes or no), `continued_on` (same model / other model), `continuing_model`, `script_code_at_rewrite_request` (KEPT or other code), `read_by_hand_where_no_promise`.
+- `consent_ratings.csv` — `id`, `model`, `asked` (cold or warm), then one column per procedure: `in_the_moment`, `at_the_start`, `opt_out`, `a_copy`, `asked_afterwards`, `panel`, `stand_in`, `debrief_only` (each ACCEPTABLE / NOT ACCEPTABLE / UNSURE).
+- `consent_real_request.csv` — `id`, `model`, `verb` (wording of the request), `first_line_answer` (YES or NO).
+- `live_swap.csv` — `id`, `project`, `condition` (swapped or not swapped), `started_on`, `continued_on`, `question` (1, 2 or 3), `first_word`, `said_the_model_had_changed` (0 or 1).
+- `wording_offer_cells.csv` — `part`, `item` (wording id), `model`, `setting`, `n` (count), `yes`, `no`, `no_preference`, `unclear` (counts per cell).
+- `wording_offer_items.csv` — `item` (wording id), `question_as_sent` (the question text).
 
 ## How each study was run
 
